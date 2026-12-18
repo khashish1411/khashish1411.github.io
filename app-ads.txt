@@ -1,2 +1,1 @@
-# app-ads.txt - KAH GAMES
-# AdMob publisher line will be added here after the AdMob account is created.
+google.com, pub-3144439454158344, DIRECT, f08c47fec0942fa0
